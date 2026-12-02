@@ -1,0 +1,16 @@
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.exe
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.deps.json
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.runtimeconfig.json
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.runtimeconfig.dev.json
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.dll
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\bin\Debug\net8.0\SiakadConsole.pdb
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.AssemblyInfoInputs.cache
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.AssemblyInfo.cs
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.csproj.CoreCompileInputs.cache
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.dll
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\refint\SiakadConsole.dll
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.pdb
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadConsole.genruntimeconfig.cache
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\ref\SiakadConsole.dll
+D:\Tugas sem3 YT - Pintasan (2)\SiakadConsole-UTS\SiakadConsole\obj\Debug\net8.0\SiakadCo.B0D59C46.Up2Date
